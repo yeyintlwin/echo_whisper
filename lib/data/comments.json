@@ -1,0 +1,68 @@
+{
+  "comments": [
+    {
+      "id": "1",
+      "postId": "1",
+      "authorId": 2,
+      "content": "Great post! Really enjoyed reading this.",
+      "createdAt": "2024-01-01T10:00:00.000Z",
+      "updatedAt": "2024-01-01T10:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "postId": "1",
+      "authorId": 3,
+      "content": "Thanks for sharing! This is very helpful.",
+      "createdAt": "2024-01-01T10:05:00.000Z",
+      "updatedAt": "2024-01-01T10:05:00.000Z"
+    },
+    {
+      "id": "3",
+      "postId": "1",
+      "authorId": 4,
+      "content": "I totally agree with your points here.",
+      "createdAt": "2024-01-01T10:10:00.000Z",
+      "updatedAt": "2024-01-01T10:10:00.000Z"
+    },
+    {
+      "id": "4",
+      "postId": "2",
+      "authorId": 1,
+      "content": "Flutter is indeed amazing! Great work on your app.",
+      "createdAt": "2024-01-01T11:50:00.000Z",
+      "updatedAt": "2024-01-01T11:50:00.000Z"
+    },
+    {
+      "id": "5",
+      "postId": "2",
+      "authorId": 5,
+      "content": "The hot reload feature is a game changer for sure!",
+      "createdAt": "2024-01-01T11:55:00.000Z",
+      "updatedAt": "2024-01-01T11:55:00.000Z"
+    },
+    {
+      "id": "6",
+      "postId": "2",
+      "authorId": 6,
+      "content": "What kind of app did you build? Would love to hear more details.",
+      "createdAt": "2024-01-01T12:00:00.000Z",
+      "updatedAt": "2024-01-01T12:00:00.000Z"
+    },
+    {
+      "id": "7",
+      "postId": "2",
+      "authorId": 7,
+      "content": "Congratulations on completing your first Flutter app! 🎉",
+      "createdAt": "2024-01-01T12:05:00.000Z",
+      "updatedAt": "2024-01-01T12:05:00.000Z"
+    },
+    {
+      "id": "8",
+      "postId": "3",
+      "authorId": 2,
+      "content": "Excellent insights on the future of mobile development!",
+      "createdAt": "2024-01-01T10:35:00.000Z",
+      "updatedAt": "2024-01-01T10:35:00.000Z"
+    }
+  ]
+}

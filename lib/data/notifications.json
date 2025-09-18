@@ -1,0 +1,92 @@
+{
+  "notifications": [
+    {
+      "id": "1",
+      "type": "like",
+      "title": "Bob liked your post",
+      "subtitle": "\"Short Post\"",
+      "actorId": 2,
+      "targetId": "1",
+      "targetType": "post",
+      "createdAt": "2024-01-01T11:58:00.000Z",
+      "isRead": false
+    },
+    {
+      "id": "2",
+      "type": "comment",
+      "title": "Jane Smith commented on your post",
+      "subtitle": "\"Short Post\"",
+      "actorId": 3,
+      "targetId": "1",
+      "targetType": "post",
+      "createdAt": "2024-01-01T11:55:00.000Z",
+      "isRead": false
+    },
+    {
+      "id": "3",
+      "type": "like",
+      "title": "Mike Johnson liked your post",
+      "subtitle": "\"Medium Post\"",
+      "actorId": 4,
+      "targetId": "2",
+      "targetType": "post",
+      "createdAt": "2024-01-01T11:50:00.000Z",
+      "isRead": true
+    },
+    {
+      "id": "4",
+      "type": "comment",
+      "title": "Sarah Wilson commented on your post",
+      "subtitle": "\"Medium Post\"",
+      "actorId": 5,
+      "targetId": "2",
+      "targetType": "post",
+      "createdAt": "2024-01-01T11:45:00.000Z",
+      "isRead": true
+    },
+    {
+      "id": "5",
+      "type": "like",
+      "title": "David Brown liked your post",
+      "subtitle": "\"Long Post\"",
+      "actorId": 6,
+      "targetId": "3",
+      "targetType": "post",
+      "createdAt": "2024-01-01T10:35:00.000Z",
+      "isRead": false
+    },
+    {
+      "id": "6",
+      "type": "comment",
+      "title": "Lisa Davis commented on your post",
+      "subtitle": "\"Long Post\"",
+      "actorId": 7,
+      "targetId": "3",
+      "targetType": "post",
+      "createdAt": "2024-01-01T10:30:00.000Z",
+      "isRead": false
+    },
+    {
+      "id": "7",
+      "type": "like",
+      "title": "Tom Anderson liked your post",
+      "subtitle": "\"Tech Update\"",
+      "actorId": 8,
+      "targetId": "4",
+      "targetType": "post",
+      "createdAt": "2024-01-01T09:20:00.000Z",
+      "isRead": true
+    },
+    {
+      "id": "8",
+      "type": "comment",
+      "title": "Emma Taylor commented on your post",
+      "subtitle": "\"Tech Update\"",
+      "actorId": 9,
+      "targetId": "4",
+      "targetType": "post",
+      "createdAt": "2024-01-01T09:15:00.000Z",
+      "isRead": true
+    }
+  ]
+}

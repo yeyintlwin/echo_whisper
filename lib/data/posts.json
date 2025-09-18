@@ -1,0 +1,112 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "content": "🌟 Just having a great day! Keep smiling everyone!",
+      "authorId": 1,
+      "createdAt": "2024-01-01T12:00:00.000Z",
+      "updatedAt": "2024-01-01T12:00:00.000Z",
+      "likesCount": 12,
+      "commentsCount": 3
+    },
+    {
+      "id": "2",
+      "content": "Just completed my first Flutter app! It's amazing how quickly you can build beautiful apps with Flutter. The hot reload feature is a game changer for development. What should I build next? 📱✨",
+      "authorId": 2,
+      "createdAt": "2024-01-01T11:45:00.000Z",
+      "updatedAt": "2024-01-01T11:45:00.000Z",
+      "likesCount": 34,
+      "commentsCount": 7
+    },
+    {
+      "id": "3",
+      "content": "Today I want to share my thoughts on the future of mobile development. With the rapid advancement of AI and machine learning, we're seeing incredible innovations in how we build and deploy applications. Flutter has been a game-changer for cross-platform development, allowing us to create beautiful, performant apps for both iOS and Android from a single codebase. The community around Flutter is amazing, and the ecosystem continues to grow with new packages and tools being released regularly. I'm excited to see what the next few years will bring to mobile development! 🚀",
+      "authorId": 1,
+      "createdAt": "2024-01-01T10:30:00.000Z",
+      "updatedAt": "2024-01-01T10:30:00.000Z",
+      "likesCount": 56,
+      "commentsCount": 12
+    },
+    {
+      "id": "4",
+      "content": "Just finished reading about the latest updates to React Native. The new architecture looks promising! 🔥",
+      "authorId": 3,
+      "createdAt": "2024-01-01T09:15:00.000Z",
+      "updatedAt": "2024-01-01T09:15:00.000Z",
+      "likesCount": 23,
+      "commentsCount": 5
+    },
+    {
+      "id": "5",
+      "content": "Nothing beats a good cup of coffee while debugging code ☕️",
+      "authorId": 4,
+      "createdAt": "2024-01-01T08:45:00.000Z",
+      "updatedAt": "2024-01-01T08:45:00.000Z",
+      "likesCount": 18,
+      "commentsCount": 2
+    },
+    {
+      "id": "6",
+      "content": "Working on a new side project this weekend. Can't wait to share it with everyone! 💻",
+      "authorId": 5,
+      "createdAt": "2024-01-01T07:20:00.000Z",
+      "updatedAt": "2024-01-01T07:20:00.000Z",
+      "likesCount": 29,
+      "commentsCount": 8
+    },
+    {
+      "id": "7",
+      "content": "Started learning about microservices architecture today. The concepts are fascinating! 🏗️",
+      "authorId": 6,
+      "createdAt": "2024-01-01T06:10:00.000Z",
+      "updatedAt": "2024-01-01T06:10:00.000Z",
+      "likesCount": 15,
+      "commentsCount": 4
+    },
+    {
+      "id": "8",
+      "content": "Found some amazing design patterns today. The attention to detail in modern UI design is incredible! 🎨",
+      "authorId": 7,
+      "createdAt": "2024-01-01T05:30:00.000Z",
+      "updatedAt": "2024-01-01T05:30:00.000Z",
+      "likesCount": 41,
+      "commentsCount": 9
+    },
+    {
+      "id": "9",
+      "content": "Always remember to keep your dependencies updated! Security vulnerabilities can be lurking in outdated packages. 🔒",
+      "authorId": 8,
+      "createdAt": "2024-01-01T04:45:00.000Z",
+      "updatedAt": "2024-01-01T04:45:00.000Z",
+      "likesCount": 37,
+      "commentsCount": 6
+    },
+    {
+      "id": "10",
+      "content": "Working with large datasets today. The insights we can extract from data are truly remarkable! 📊",
+      "authorId": 9,
+      "createdAt": "2024-01-01T03:20:00.000Z",
+      "updatedAt": "2024-01-01T03:20:00.000Z",
+      "likesCount": 22,
+      "commentsCount": 3
+    },
+    {
+      "id": "11",
+      "content": "useEffect and useState are becoming second nature now. React hooks are so powerful! ⚛️",
+      "authorId": 10,
+      "createdAt": "2024-01-01T02:15:00.000Z",
+      "updatedAt": "2024-01-01T02:15:00.000Z",
+      "likesCount": 31,
+      "commentsCount": 7
+    },
+    {
+      "id": "12",
+      "content": "Good documentation is worth its weight in gold. Taking time to write clear docs saves so much time later! 📚",
+      "authorId": 11,
+      "createdAt": "2024-01-01T01:00:00.000Z",
+      "updatedAt": "2024-01-01T01:00:00.000Z",
+      "likesCount": 26,
+      "commentsCount": 5
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "currentUser": {
+    "id": 1,
+    "username": "Alice",
+    "displayName": "Alice",
+    "avatarUrl": "https://ui-avatars.com/api/?name=Alice&background=9C27B0&color=fff&size=100",
+    "bio": "Flutter developer and coffee enthusiast ☕",
+    "postsCount": 42,
+    "createdAt": "2023-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  }
+}
