@@ -98,7 +98,8 @@ class _PostItemState extends State<PostItem> {
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
                       Text(
-                        widget.post.authorUsername,
+                        widget.post.authorDisplayName ??
+                            widget.post.authorUsername,
                         style: TextStyle(
                           fontWeight: FontWeight.bold,
                           fontSize: 16,
